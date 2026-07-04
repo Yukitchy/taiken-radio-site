@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "showName": "ゼロからの体験ツアーガイドラジオ",
+    "diagnosisTitle": "体験ツアーガイド診断",
+    "heroTitle": "あなたに最適な回を見つけましょう",
+    "heroSubtitle": "いくつかの簡単な質問にお答えいただくことで、\nあなたの状況に合ったおすすめのエピソードをご紹介します。",
+    "brandEmoji": "🎧",
+    "showSpotifyUrl": "https://open.spotify.com/show/1vSXCagPPaTKUwG6UGxrV3",
+    "showApplePodcastUrl": "",
+    "showYouTubeUrl": "https://www.youtube.com/@taiken_radio",
+    "contactFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdp_6nkUURUWmmVwnq3C9cuWSRWio_oa3GY-H6zn0lTL4Rf3g/viewform?usp=sf_link"
+  },
+  "start": "q_stage",
+  "questions": {
+    "q_stage": {
+      "title": "まず、あなたの状況を教えてください",
+      "options": [
+        { "label": "これから体験ツアーガイドを始めたい", "next": "q_new" },
+        { "label": "すでに体験ツアーガイドをしている", "next": "q_active" }
+      ]
+    },
+    "q_new": {
+      "title": "一番知りたいことはどれですか？",
+      "options": [
+        { "label": "何から始めればいいか（始め方）", "next": "result:start_guide" },
+        { "label": "どんなツアーを作ればいいか（ネタ探し）", "next": "result:tour_ideas" },
+        { "label": "登録・プラットフォームのこと", "next": "result:registration" },
+        { "label": "英語・言語のことが不安", "next": "result:language" }
+      ]
+    },
+    "q_active": {
+      "title": "今の一番の悩みはどれですか？",
+      "options": [
+        { "label": "集客が思うように伸びない", "next": "result:marketing" },
+        { "label": "価格設定に迷っている", "next": "result:pricing" },
+        { "label": "レビューがなかなか増えない", "next": "result:reviews" },
+        { "label": "ゲストの満足度をもっと上げたい", "next": "result:guest_satisfaction" },
+        { "label": "当日の運営・トラブル対応が不安", "next": "result:operations" },
+        { "label": "自分の体力・モチベーションの維持", "next": "result:health" },
+        { "label": "事業を広げたい・法人化したい", "next": "result:growth" }
+      ]
+    }
+  },
+  "results": {
+    "start_guide": {
+      "category": "体験ツアーの始め方",
+      "lead": "まずはここから。ゼロから体験ツアーを立ち上げる全体像がつかめる回です。",
+      "episodes": [
+        { "number": "108", "reason": "どんなツアーをやるべきか、体験ツアーの始め方をイチから解説した第1回です。" },
+        { "number": "109", "reason": "タイトル・プロフィール・写真の決め方まで、登録の実務がわかる第2回です。" },
+        { "number": "110", "reason": "レビューとSNSでの集客まで踏み込んだ、始め方シリーズの完結編です。" },
+        { "number": "2", "reason": "自分の「好き」から体験を作る、ツアー作成に必要な4つのポイントを紹介します。" }
+      ]
+    },
+    "tour_ideas": {
+      "category": "ツアーのネタ探し・作り方",
+      "lead": "「何をツアーにすればいいか分からない」を解消するヒント集です。",
+      "episodes": [
+        { "number": "2", "reason": "自分の「好き」を軸に体験を作る発想法。ネタ探しの出発点になります。" },
+        { "number": "25", "reason": "ゲストに応じた訪問場所の選び方。ルート作りの考え方が身につきます。" },
+        { "number": "38", "reason": "自分にしかできないパーソナライズドツアーを作りたい人の実例回です。" },
+        { "number": "52", "reason": "ボードゲームで体験ツアーを作る、ユニークな切り口のゲスト回です。" }
+      ]
+    },
+    "registration": {
+      "category": "登録・プラットフォーム",
+      "lead": "OTAサイトへの登録や予約管理ツールなど、土台づくりの回です。",
+      "episodes": [
+        { "number": "3", "reason": "そもそもOTAサイトとは何か。資格がなくても登録できる仕組みを解説します。" },
+        { "number": "51", "reason": "Airbnbで体験ツアー登録が可能になった、規制解除のニュース回です。" },
+        { "number": "79", "reason": "Airbnbサービスのアップデート内容と、便利になった点をまとめています。" },
+        { "number": "81", "reason": "予約管理ツールJTB Bokunの使いこなし方を紹介します。" }
+      ]
+    },
+    "language": {
+      "category": "英語・言語対応",
+      "lead": "「英語が不安…」でも大丈夫。言語の壁を越えるための回です。",
+      "episodes": [
+        { "number": "117", "reason": "英語が話せなくてもガイドはできる。AI翻訳の可能性を掘り下げます。" },
+        { "number": "16", "reason": "ゲストからのよくある質問と、その答え方のストックを増やせます。" }
+      ]
+    },
+    "marketing": {
+      "category": "集客・SNSマーケティング",
+      "lead": "予約が伸び悩む人へ。SNS運用と最新の集客ノウハウをまとめました。",
+      "episodes": [
+        { "number": "8", "reason": "頑張りすぎずに続けるSNS活用の基本。まずここから。" },
+        { "number": "9", "reason": "Instagramだけでは不十分？複数チャネルの使い分けを解説します。" },
+        { "number": "73", "reason": "質より量。SNS毎日投稿を1ヶ月半やってみた実体験レポートです。" },
+        { "number": "87", "reason": "AI時代の新しい集客キーワード「LLMO」について解説します。" },
+        { "number": "114", "reason": "地方でゲストが来ない場合の集客方法にフォーカスした回です。" }
+      ]
+    },
+    "pricing": {
+      "category": "価格設定",
+      "lead": "高い・安いをどう決める？価格に迷ったときの2回セットです。",
+      "episodes": [
+        { "number": "20", "reason": "価格設定の考え方の前編。高い・安いの決め方を掘り下げます。" },
+        { "number": "21", "reason": "答えがなくても比較調査を徹底する、価格設定の後編です。" }
+      ]
+    },
+    "reviews": {
+      "category": "レビュー獲得",
+      "lead": "レビューは信頼の資産。効率よく集めるための実践回です。",
+      "episodes": [
+        { "number": "7", "reason": "まずは10件。知人からレビューを書いてもらう始め方を解説します。" },
+        { "number": "115", "reason": "Viatorでレビューを書いてもらうための具体的な方法を紹介します。" },
+        { "number": "120", "reason": "ゲストに効率よくレビューを書いてもらう導線づくりの回です。" }
+      ]
+    },
+    "guest_satisfaction": {
+      "category": "ゲスト満足度アップ",
+      "lead": "リピートと高評価につながる、ゲスト対応の引き出しを増やします。",
+      "episodes": [
+        { "number": "19", "reason": "鉄板ネタで距離を縮める、アイスブレイクの方法を紹介します。" },
+        { "number": "43", "reason": "本当に喜ばれるものは何か。ゲストの意外なリクエストから学びます。" },
+        { "number": "126", "reason": "ゲストを楽しませる会話の質問集。当日すぐ使えます。" },
+        { "number": "119", "reason": "VIPゲストのガイドで気を付ける3つのポイントを解説します。" }
+      ]
+    },
+    "operations": {
+      "category": "当日の運営・緊急対応",
+      "lead": "遅刻・天候・体調不良…当日のトラブルに備える回をまとめました。",
+      "episodes": [
+        { "number": "10", "reason": "注意喚起で遅刻率を激減させる、遅刻対策の実践回です。" },
+        { "number": "26", "reason": "中止？延期？天候との付き合い方と事前連絡のコツを解説します。" },
+        { "number": "84", "reason": "ゲストが熱中症になったときの対応。夏場のガイド必聴です。" },
+        { "number": "122", "reason": "遅刻・音信不通・迷子など、ガイド時の緊急対応をまとめた回です。" }
+      ]
+    },
+    "health": {
+      "category": "ガイドの健康・継続",
+      "lead": "長く続けるための、ガイド自身のコンディション管理の回です。",
+      "episodes": [
+        { "number": "41", "reason": "ガイドの体調管理法。おすすめのサービス・商品も紹介します。" },
+        { "number": "101", "reason": "睡眠・運動を軽んじない。ツアーガイドの健康管理の回です。" },
+        { "number": "105", "reason": "閑散期の過ごし方。オフシーズンの使い方で差がつきます。" }
+      ]
+    },
+    "growth": {
+      "category": "事業拡大・法人化",
+      "lead": "次のステージへ。展開・仲間づくり・法人化を考える回です。",
+      "episodes": [
+        { "number": "59", "reason": "法人成りの適切なタイミングとメリット・デメリットを解説します。" },
+        { "number": "47", "reason": "大阪でもカスタマイズツアーを始めた、エリア展開の実例回です。" },
+        { "number": "104", "reason": "全国にツアーガイドのネットワークを広げたい、今後の目標を聞く回です。" }
+      ]
+    }
+  }
+}

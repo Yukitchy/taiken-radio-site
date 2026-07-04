@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>管理画面 — 体験ツアーガイド診断</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  body{background:#f4f6fb}
+  .admin{max-width:920px;margin:0 auto;padding:20px 18px 80px}
+  .admin h1{font-size:1.5rem;margin:6px 0 2px}
+  .admin .sub{color:var(--muted);margin:0 0 18px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:#f4f6fb;padding:12px 0;z-index:10;border-bottom:1px solid var(--line)}
+  .tab{padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:.92rem;color:var(--muted)}
+  .tab.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+  .panel{display:none;padding-top:18px}
+  .panel.active{display:block}
+  .box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;box-shadow:var(--shadow-sm)}
+  .box h3{margin:0 0 12px;font-size:1.05rem;display:flex;align-items:center;gap:8px;justify-content:space-between}
+  .box h3 .k{color:var(--muted);font-weight:600;font-size:.82rem;background:#eef1f7;padding:3px 9px;border-radius:8px}
+  label.f{display:block;margin:10px 0 4px;font-weight:700;font-size:.85rem;color:#374151}
+  input.t,textarea.t,select.t{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+  textarea.t{min-height:60px;resize:vertical;line-height:1.6}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .row > *{flex:1;min-width:120px}
+  .opt-row,.ep-row{border:1px dashed var(--line);border-radius:10px;padding:12px;margin-top:10px;background:#fafbfe}
+  .btn-mini{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 12px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.85rem;color:var(--ink)}
+  .btn-mini:hover{border-color:var(--primary)}
+  .btn-mini.danger{color:#c0392b;border-color:#f0c9c4}
+  .btn-mini.danger:hover{background:#fdecea}
+  .btn-add{background:var(--primary-soft);border:1px dashed var(--primary);color:var(--primary-2);border-radius:10px;padding:10px 14px;font-weight:800;cursor:pointer;font-family:inherit;width:100%;margin-top:4px}
+  .toolbar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 18px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;box-shadow:0 -6px 20px rgba(0,0,0,.05);z-index:30}
+  .toolbar .status{color:var(--muted);font-size:.85rem;flex:1;min-width:160px;text-align:left}
+  .hint{font-size:.82rem;color:var(--muted);margin:6px 0 0;line-height:1.6}
+  .warn{background:#fff8e6;border:1px solid #f5e2a8;border-radius:10px;padding:12px;font-size:.85rem;color:#7a5b00}
+  .grip{display:flex;gap:6px}
+  code{background:#eef1f7;padding:1px 6px;border-radius:6px;font-size:.85em}
+  .num-badge{flex:0 0 auto;min-width:64px}
+</style>
+</head>
+<body>
+<div class="admin">
+  <h1>🛠️ 体験ツアーガイド診断 管理画面</h1>
+  <p class="sub">診断の質問・振り分け・おすすめ回を編集し、「公開」でサイトに反映します。</p>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="meta">基本設定</button>
+    <button class="tab" data-tab="tree">診断ツリー</button>
+    <button class="tab" data-tab="results">結果画面</button>
+    <button class="tab" data-tab="episodes">エピソード</button>
+    <button class="tab" data-tab="publish">公開設定</button>
+  </div>
+
+  <div class="panel active" id="panel-meta"></div>
+  <div class="panel" id="panel-tree"></div>
+  <div class="panel" id="panel-results"></div>
+  <div class="panel" id="panel-episodes"></div>
+  <div class="panel" id="panel-publish"></div>
+</div>
+
+<div class="toolbar">
+  <span class="status" id="status">読み込み中…</span>
+  <button class="btn-mini" id="btnPreview">▶ プレビュー</button>
+  <button class="btn-mini" id="btnDownload">⬇ JSONを保存</button>
+  <button class="btn btn-primary" id="btnPublish" style="padding:11px 22px">🚀 公開する</button>
+</div>
+
+<script src="assets/admin.js"></script>
+</body>
+</html>

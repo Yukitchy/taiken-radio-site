@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ゼロからの体験ツアーガイドラジオ</title>
+<meta name="description" content="体験ツアーガイドを始めたい人・続けている人へ。あなたの状況に合ったおすすめのエピソードを診断でご案内します。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <span class="spacer"></span>
+    <div class="title"><span id="brandEmoji">🎧</span><span id="showName">ゼロからの体験ツアーガイドラジオ</span></div>
+    <span class="spacer"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 id="heroTitle">あなたに最適な回を見つけましょう</h1>
+    <p id="heroSubtitle">いくつかの簡単な質問にお答えいただくことで、
+あなたの状況に合ったおすすめのエピソードをご紹介します。</p>
+    <div class="home-cta">
+      <a class="btn btn-primary" href="onboarding.html">診断を始める &nbsp;→</a>
+    </div>
+    <p class="muted" style="font-size:.85rem;margin:0">所要時間 1分未満 ／ 個人情報は収集しません</p>
+  </section>
+
+  <section class="feature-grid">
+    <div class="feature"><div class="emoji">🧭</div><h3>これから始めたい</h3><p>何から手をつければいいか、始め方の全体像がつかめる回へご案内します。</p></div>
+    <div class="feature"><div class="emoji">📈</div><h3>集客を伸ばしたい</h3><p>SNS運用・価格設定・レビュー獲得など、伸び悩みを解消する回へ。</p></div>
+    <div class="feature"><div class="emoji">🤝</div><h3>ゲスト満足度を上げたい</h3><p>アイスブレイクから当日の緊急対応まで、現場で効く回をピックアップ。</p></div>
+    <div class="feature"><div class="emoji">🚀</div><h3>事業を広げたい</h3><p>法人化・エリア展開・仲間づくりなど、次のステージの回をご紹介。</p></div>
+  </section>
+
+  <div class="home-cta" style="margin-top:34px">
+    <a class="btn btn-primary" href="onboarding.html">あなたに合う回を診断する &nbsp;→</a>
+  </div>
+
+  <section class="center" style="margin-top:40px">
+    <p class="muted" style="margin-bottom:10px">各プラットフォームで配信中</p>
+    <div class="platforms" id="platforms"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div id="footContact" class="hidden" style="margin-bottom:10px"><a id="contactLink" href="#" target="_blank" rel="noopener" style="color:var(--primary-2);font-weight:700">お問い合わせ・番組へのご感想はこちら →</a></div>
+  <div id="footShowName">ゼロからの体験ツアーガイドラジオ</div>
+  <div style="margin-top:6px">WITH YOSHI &amp; YUUKI</div>
+</footer>
+
+<script>
+fetch('data/routing.json?v='+Date.now()).then(r=>r.json()).then(cfg=>{
+  const m=cfg.meta||{};
+  if(m.showName){document.getElementById('showName').textContent=m.showName;document.getElementById('footShowName').textContent=m.showName;}
+  if(m.brandEmoji)document.getElementById('brandEmoji').textContent=m.brandEmoji;
+  if(m.heroTitle)document.getElementById('heroTitle').textContent=m.heroTitle;
+  if(m.heroSubtitle)document.getElementById('heroSubtitle').textContent=m.heroSubtitle;
+  const p=document.getElementById('platforms');
+  const links=[['Spotify',m.showSpotifyUrl],['Apple Podcast',m.showApplePodcastUrl],['YouTube',m.showYouTubeUrl]];
+  links.forEach(([name,url])=>{ if(url){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=name;p.appendChild(a);} });
+  if(!p.children.length)p.parentElement.classList.add('hidden');
+  if(m.contactFormUrl){document.getElementById('contactLink').href=m.contactFormUrl;document.getElementById('footContact').classList.remove('hidden');}
+}).catch(()=>{});
+</script>
+</body>
+</html>
