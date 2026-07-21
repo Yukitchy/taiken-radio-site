@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taiken.yuukipodcast.com/sitemap.xml
