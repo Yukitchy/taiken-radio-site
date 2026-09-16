@@ -1,132 +1,1006 @@
 {
   "show": "ゼロからの体験ツアーガイドラジオ",
   "episodes": [
-    { "number": "1", "title": "体験ツアーとツアーガイドの違いとは？|ゼロからの体験ツアーラジオ始めます！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "2", "title": "自分の「好き」を見つけるべし！|体験作成に必要な4つのポイントとは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "3", "title": "資格がなくても登録できる！|OTAサイトとは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "4", "title": "シンプルでわかりやすくすべし！|ツアーのタイトルと紹介文を考えよう", "desc": "", "duration": "", "spotify": "" },
-    { "number": "5", "title": "数字で情熱を伝えるべし！|OTAサイトの自己紹介文を考えよう", "desc": "", "duration": "", "spotify": "" },
-    { "number": "6", "title": "楽しい様子が伝わる1枚を選ぶべし！|OTAサイトに登録する写真を考えよう", "desc": "", "duration": "", "spotify": "" },
-    { "number": "7", "title": "10件を目標に、知人から書いてもらうべし！|ツアーのレビューを獲得しよう", "desc": "", "duration": "", "spotify": "" },
-    { "number": "8", "title": "目的を定め、頑張りすぎずに運用すべし！|SNS活用①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "9", "title": "Instagramだけじゃ不十分？|SNS活用②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "10", "title": "注意喚起で遅刻率を激減すべし！|遅刻対策どうする？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "11", "title": "映えよりも自然な様子を重視すべし！|ゲストに喜ばれる写真撮影", "desc": "", "duration": "", "spotify": "" },
-    { "number": "12", "title": "人気ツアーの共通点を読み解くべし！|レビューを読む", "desc": "", "duration": "", "spotify": "" },
-    { "number": "13", "title": "体験ツアーを始めたい人と話してみた！|ゲスト:Sachikoさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "14", "title": "「聞く力」について考える", "desc": "", "duration": "", "spotify": "" },
-    { "number": "15", "title": "本音を打ち明けられる関係を目指すべし！|ゲストと友人になる3ステップ", "desc": "", "duration": "", "spotify": "" },
-    { "number": "16", "title": "日本にゴミ箱が少ないのはなぜ？|ゲストからのよくある質問集とその答え方", "desc": "", "duration": "", "spotify": "" },
-    { "number": "18", "title": "デキるガイドは雰囲気作りが上手い！|印象深い体験ツアーは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "19", "title": "鉄板ネタで仲良くなるきっかけを作るべし！|アイスブレイクの方法とは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "20", "title": "高い・安いをどう決めるべき？|価格設定について①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "21", "title": "答えが無くても比較調査を徹底すべし！|価格設定について②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "22", "title": "「話が長くてつまらない」と言われた|しくじり話とその改善策", "desc": "", "duration": "", "spotify": "" },
-    { "number": "23", "title": "ビーガン？ペスカタリアン？ハラール？|各国の食事スタイル対応", "desc": "", "duration": "", "spotify": "" },
-    { "number": "24", "title": "この仕事を楽しく続けられる理由は？|ゲスト・民泊ホストてつろー先生", "desc": "", "duration": "", "spotify": "" },
-    { "number": "25", "title": "コスパ？休憩場所？ゲストに応じて一番大切なことを見極めるべし！|訪問場所の選び方", "desc": "", "duration": "", "spotify": "" },
-    { "number": "26", "title": "中止？延期？事前の連絡でハッキリさせるべし！|天候との付き合い方", "desc": "", "duration": "", "spotify": "" },
-    { "number": "27", "title": "意外と知られてない？耳寄り情報でゲストを惹きつけるべし！|ツアーで使える豆知識", "desc": "", "duration": "", "spotify": "" },
-    { "number": "28", "title": "最初は散々？失敗からのターニングポイントとは|ヨシのガイド遍歴①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "29", "title": "フィードバックを参考に改善した３つのポイントとは？|ヨシのガイド遍歴②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "30", "title": "低評価の理由は〇〇過多と〇〇不足？|ヨシのガイド遍歴③", "desc": "", "duration": "", "spotify": "" },
-    { "number": "31", "title": "ゲストの友達になれるようなガイドであるべし！|ヨシのガイド遍歴④", "desc": "", "duration": "", "spotify": "" },
-    { "number": "32", "title": "ゲストに気を使いすぎるのも逆効果？|ヨシのガイド遍歴⑤", "desc": "", "duration": "", "spotify": "" },
-    { "number": "33", "title": "観光客と地元民のすれ違いを避けるために|オーバーツーリズムについて考える", "desc": "", "duration": "", "spotify": "" },
-    { "number": "34", "title": "ガイドってやる意味あるの？|ユウキのガイド遍歴①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "35", "title": "ゲストが喜ぶものを決めつけるな！|ユウキのガイド遍歴②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "36", "title": "今すぐAirbnbで貸切ツアーをつくろう！|限定紹介プログラムについて", "desc": "", "duration": "", "spotify": "" },
-    { "number": "37", "title": "「これで喜ぶんでしょ？」そんな思い込みは捨てるべし！|ユウキのガイド遍歴③", "desc": "", "duration": "", "spotify": "" },
-    { "number": "38", "title": "自分にしかできないツアーを提供したい！|Personalizedツアー希望者①ダイチさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "39", "title": "食のコンシェルジュとして活動したい！|Personalizedツアー希望者②マリコさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "40", "title": "夏のおすすめアイテム紹介|暑さ対策について", "desc": "", "duration": "", "spotify": "" },
-    { "number": "41", "title": "ガイド必見のサービス&商品紹介|ガイドの体調管理法", "desc": "", "duration": "", "spotify": "" },
-    { "number": "42", "title": "単月300万人突破！しかし異変も..？|2024年6月の訪日観光客データ", "desc": "", "duration": "", "spotify": "" },
-    { "number": "43", "title": "本当に喜ばれるものはコレだ！|ゲストの意外なリクエストとは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "44", "title": "料理体験を経てインフルエンサーに！コロナ禍を乗り切った経緯とは？|ゲスト・ミワさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "45", "title": "食器から食文化を変えていく！こだわりの一品使ってみませんか？|ゲスト・ミワさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "46", "title": "年末年始、ゲストに何を勧める？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "47", "title": "大阪でもカスタマイズツアーを始めよう！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "48", "title": "ひるおびで新宿ツアーが紹介されました！|急なインタビューへの備えとは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "49", "title": "Suica/充電器/シェアサイクル/終電|意外と喜ばれる豆知識", "desc": "", "duration": "", "spotify": "" },
-    { "number": "50", "title": "祝50回！1年のラジオ配信を振り返る", "desc": "", "duration": "", "spotify": "" },
-    { "number": "51", "title": "ついに規制解除！Airbnb体験ツアー登録が可能になりました！！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "52", "title": "ボードゲームで体験ツアーを作りたい！|ゲスト:カラスさん①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "53", "title": "とりあえず何から始めるべき？最初の一歩を踏み出そう！|ゲスト:カラスさん②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "54", "title": "インスタがプチバズり！その理由は？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "55", "title": "ツアーガイドのAI活用/最新ツールはこう使うべし！！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "56", "title": "実際のところ何するの？ハロウィンについて聞かれた時の対応", "desc": "", "duration": "", "spotify": "" },
-    { "number": "57", "title": "ツアーガイドにオススメの書籍3選", "desc": "", "duration": "", "spotify": "" },
-    { "number": "58", "title": "ウォーキングツアーをする時のコツと注意点は？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "59", "title": "適切なタイミング/メリット・デメリットは？法人成りについて", "desc": "", "duration": "", "spotify": "" },
-    { "number": "60", "title": "即対応しないとアカウント削除?!ViatorのEU規制への対応について説明します", "desc": "", "duration": "", "spotify": "" },
-    { "number": "61", "title": "2024年11月のざっくり所感", "desc": "", "duration": "", "spotify": "" },
-    { "number": "62", "title": "最近どんなゲストが増えた？2024年振り返り|姉妹番組コラボ回(前編)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "63", "title": "2024年の訪日外客数、2019年を超え過去最多！/行く年来る年", "desc": "", "duration": "", "spotify": "" },
-    { "number": "64", "title": "年末年始はどうだった？/富裕層のもてなし方", "desc": "", "duration": "", "spotify": "" },
-    { "number": "65", "title": "日常生活の延長？それこそが魅力的なコンテンツ！ゲストカズさん&ノビーさん①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "66", "title": "後の心配よりも楽しさを追求せよ！ゲストカズさん&ノビーさん②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "67", "title": "1月2月は閑散期！海外旅行に行ってきました", "desc": "", "duration": "", "spotify": "" },
-    { "number": "68", "title": "「一杯どうぞ！」ゲストからチップをもらう為の工夫", "desc": "", "duration": "", "spotify": "" },
-    { "number": "69", "title": "体験ツアー始めました！何に苦労した？(ゲストアキコさん①)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "70", "title": "集客どうしてる？始めたての人が考えるべき事とは(ゲストアキコさん②)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "71", "title": "来場数見込2800万人！大阪万博と体験ツアーの関連性", "desc": "", "duration": "", "spotify": "" },
-    { "number": "72", "title": "最高記録更新中！2025年上旬の定点観測", "desc": "", "duration": "", "spotify": "" },
-    { "number": "73", "title": "質より量！SNSの毎日投稿を1ヶ月半やってみた", "desc": "", "duration": "", "spotify": "" },
-    { "number": "74", "title": "ツアーガイドが買って良かったもの", "desc": "", "duration": "", "spotify": "" },
-    { "number": "75", "title": "ゲストにあげると喜ばれるプレゼント", "desc": "", "duration": "", "spotify": "" },
-    { "number": "76", "title": "風俗/ゲームセンター/退職代行...話すとウケる日本の裏話", "desc": "", "duration": "", "spotify": "" },
-    { "number": "77", "title": "宣材写真はここで撮れる！訪日外国人とどこで仲良くなるの？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "78", "title": "OTAサイト最新動向2025", "desc": "", "duration": "", "spotify": "" },
-    { "number": "79", "title": "エアビーがアップデート！Airbnbサービスとは？便利になった点は？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "80", "title": "日本入国に時間がかかる...そんな時はこの裏ワザ！/訪日旅行者の困りごと", "desc": "", "duration": "", "spotify": "" },
-    { "number": "81", "title": "JTB Bokunとは？使いこなせれば便利な予約管理ツールの紹介", "desc": "", "duration": "", "spotify": "" },
-    { "number": "82", "title": "パーソナライズツアーで何を紹介する？脱サラツアーガイド・Ayanoさん", "desc": "", "duration": "", "spotify": "" },
-    { "number": "83", "title": "レビューのプレッシャー、体力管理ってどうしてる？ゲストAyanoさん②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "84", "title": "ゲストが熱中症になったらどう対応すべき？(ゲストゆりさん①)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "85", "title": "ツアー中、どこまで深く情報共有すべき？(ゲストゆりさん②)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "86", "title": "大阪万博行きました！率直な感想・来場時の注意点は？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "87", "title": "LLMO(大規模言語モデル最適化)？AI時代の集客にすべきこと", "desc": "", "duration": "", "spotify": "" },
-    { "number": "88", "title": "上半期だけで二千万人突破！2025年4-6月の訪日外客数データ", "desc": "", "duration": "", "spotify": "" },
-    { "number": "89", "title": "日本語講師はガイドにオススメ！|副業紹介①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "90", "title": "日常生活自体がユニークな体験！横浜ラーメンツアーの感想", "desc": "", "duration": "", "spotify": "" },
-    { "number": "91", "title": "中国で人口トップ！体験ツアーで知った重慶の実情とは？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "92", "title": "集客が一時停止してるかも？Airbnbの書類申請問題について", "desc": "", "duration": "", "spotify": "" },
-    { "number": "93", "title": "中国・重慶で参加したツアーのここが良かった！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "94", "title": "体験ツアーガイドの本を出版しました！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "95", "title": "どんな人にお願いすべき？補助ホストについてのお悩み相談", "desc": "", "duration": "", "spotify": "" },
-    { "number": "96", "title": "大物インフルエンサーを案内して気づいたこと", "desc": "", "duration": "", "spotify": "" },
-    { "number": "97", "title": "観光\"未\"立国～ニッポンの現状～の感想", "desc": "", "duration": "", "spotify": "" },
-    { "number": "98", "title": "2025年も終盤！年末年始のツアーはどう備えるべき？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "99", "title": "年間訪日客3000万人突破！2025年7-9月定点観測", "desc": "", "duration": "", "spotify": "" },
-    { "number": "100", "title": "祝百回！2年間の放送を振り返る", "desc": "", "duration": "", "spotify": "" },
-    { "number": "101", "title": "睡眠・運動軽んじてない？ツアーガイドの健康管理", "desc": "", "duration": "", "spotify": "" },
-    { "number": "102", "title": "オーバーツーリズムにガイドができること", "desc": "", "duration": "", "spotify": "" },
-    { "number": "103", "title": "バズるコツは「こすり続ける」こと？YoutuberツアーガイドToshiさんに聞いてみた", "desc": "", "duration": "", "spotify": "" },
-    { "number": "104", "title": "全国にツアーガイドのネットワークを広げたい！今後の目標を聞いてみた(ゲスト:Toshiさん②)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "105", "title": "ツアーガイドの閑散期の過ごし方", "desc": "", "duration": "", "spotify": "" },
-    { "number": "106", "title": "フォロワー1万人達成！インスタグラムアカウントの運用について振り返る", "desc": "", "duration": "", "spotify": "" },
-    { "number": "107", "title": "2時間で楽しませる皇居ツアーのススメ(監修:脱サラガイドAyanoさん)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "108", "title": "どんなツアーをするべき？体験ツアーの始め方①", "desc": "", "duration": "", "spotify": "" },
-    { "number": "109", "title": "タイトル・プロフィール・写真はどう決める？体験ツアーの始め方②", "desc": "", "duration": "", "spotify": "" },
-    { "number": "110", "title": "レビューとSNSで集客！体験ツアーの始め方③", "desc": "", "duration": "", "spotify": "" },
-    { "number": "111", "title": "もうすぐ春ですね_繁忙期に向けてのツアー準備", "desc": "", "duration": "", "spotify": "" },
-    { "number": "112", "title": "こんな時どうする？日本の暗黙のルールについて説明", "desc": "", "duration": "", "spotify": "" },
-    { "number": "113", "title": "台湾有事問題の影響・2026年のトレンド予想は？2025年10-12月定点観測", "desc": "", "duration": "", "spotify": "" },
-    { "number": "114", "title": "地方にゲストが来ない場合の集客方法", "desc": "", "duration": "", "spotify": "" },
-    { "number": "115", "title": "Viatorのレビューを書いてもらう方法", "desc": "", "duration": "", "spotify": "" },
-    { "number": "116", "title": "Airbnb Experienceのミートアップに参加してきました", "desc": "", "duration": "", "spotify": "" },
-    { "number": "117", "title": "英語が話せなくてもガイドができる！AI翻訳の可能性", "desc": "", "duration": "", "spotify": "" },
-    { "number": "118", "title": "ゲストが1日ヒマな時、どこをおすすめする？", "desc": "", "duration": "", "spotify": "" },
-    { "number": "119", "title": "話しすぎはNG？VIPゲストのガイドで気を付ける3つのポイント", "desc": "", "duration": "", "spotify": "" },
-    { "number": "120", "title": "ゲストに効率よくレビューを書いてもらおう！", "desc": "", "duration": "", "spotify": "" },
-    { "number": "121", "title": "BUB Activity Centerに行ってきた", "desc": "", "duration": "", "spotify": "" },
-    { "number": "122", "title": "遅刻・音信不通・迷子..ガイド時の緊急対応について", "desc": "", "duration": "", "spotify": "" },
-    { "number": "123", "title": "訪日旅行者のお国柄", "desc": "", "duration": "", "spotify": "" },
-    { "number": "124", "title": "イースターの影響は？2026年第一四半期の訪日外客数定点観測", "desc": "", "duration": "", "spotify": "" },
-    { "number": "125", "title": "団体ガイドのコツを聞く(ゲスト:まさやんさん)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "126", "title": "日本に来たきっかけは？ゲストを楽しませるための会話質問集", "desc": "", "duration": "", "spotify": "" },
-    { "number": "127", "title": "ハイヤードライバーさんとの付き合い方(ゲスト:かぴさん)", "desc": "", "duration": "", "spotify": "" },
-    { "number": "128", "title": "チケットはオンラインで買うべし！江戸東京博物館に行ってきた", "desc": "", "duration": "", "spotify": "" }
+    {
+      "number": "1",
+      "title": "体験ツアーとツアーガイドの違いとは？|ゼロからの体験ツアーラジオ始めます！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "2",
+      "title": "自分の「好き」を見つけるべし！|体験作成に必要な4つのポイントとは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "3",
+      "title": "資格がなくても登録できる！|OTAサイトとは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "4",
+      "title": "シンプルでわかりやすくすべし！|ツアーのタイトルと紹介文を考えよう",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "5",
+      "title": "数字で情熱を伝えるべし！|OTAサイトの自己紹介文を考えよう",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "6",
+      "title": "楽しい様子が伝わる1枚を選ぶべし！|OTAサイトに登録する写真を考えよう",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "7",
+      "title": "10件を目標に、知人から書いてもらうべし！|ツアーのレビューを獲得しよう",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "8",
+      "title": "目的を定め、頑張りすぎずに運用すべし！|SNS活用①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "9",
+      "title": "Instagramだけじゃ不十分？|SNS活用②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "10",
+      "title": "注意喚起で遅刻率を激減すべし！|遅刻対策どうする？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "11",
+      "title": "映えよりも自然な様子を重視すべし！|ゲストに喜ばれる写真撮影",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "12",
+      "title": "人気ツアーの共通点を読み解くべし！|レビューを読む",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "13",
+      "title": "体験ツアーを始めたい人と話してみた！|ゲスト:Sachikoさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "14",
+      "title": "「聞く力」について考える",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "15",
+      "title": "本音を打ち明けられる関係を目指すべし！|ゲストと友人になる3ステップ",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "16",
+      "title": "日本にゴミ箱が少ないのはなぜ？|ゲストからのよくある質問集とその答え方",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "17",
+      "title": "日本人は観光客のことをどう思ってるの？|答えにくい質問への解答例とは？",
+      "desc": "【トピックス】「日本人は訪日観光客のことをどう思っているの？」という質問への解答例/日本人の外国人コンプレックスについて説明すべき/日本の英語教育/島国としての日本ならではの文化形成と異文化への戸惑い/日本人と仲良くする魔法の言葉「すみません」を教える/日本への敬意の表し方を伝える/よくある質問はこちらからの会話ネタとしても使えます！=「体験ツアーってなに？面白そうだけど、そんな簡単に始められるも",
+      "duration": "00:11:31",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/17_-e2eil67"
+    },
+    {
+      "number": "18",
+      "title": "デキるガイドは雰囲気作りが上手い！|印象深い体験ツアーは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "19",
+      "title": "鉄板ネタで仲良くなるきっかけを作るべし！|アイスブレイクの方法とは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "20",
+      "title": "高い・安いをどう決めるべき？|価格設定について①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "21",
+      "title": "答えが無くても比較調査を徹底すべし！|価格設定について②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "22",
+      "title": "「話が長くてつまらない」と言われた|しくじり話とその改善策",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "23",
+      "title": "ビーガン？ペスカタリアン？ハラール？|各国の食事スタイル対応",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "24",
+      "title": "この仕事を楽しく続けられる理由は？|ゲスト・民泊ホストてつろー先生",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "25",
+      "title": "コスパ？休憩場所？ゲストに応じて一番大切なことを見極めるべし！|訪問場所の選び方",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "26",
+      "title": "中止？延期？事前の連絡でハッキリさせるべし！|天候との付き合い方",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "27",
+      "title": "意外と知られてない？耳寄り情報でゲストを惹きつけるべし！|ツアーで使える豆知識",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "28",
+      "title": "最初は散々？失敗からのターニングポイントとは|ヨシのガイド遍歴①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "29",
+      "title": "フィードバックを参考に改善した３つのポイントとは？|ヨシのガイド遍歴②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "30",
+      "title": "低評価の理由は〇〇過多と〇〇不足？|ヨシのガイド遍歴③",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "31",
+      "title": "ゲストの友達になれるようなガイドであるべし！|ヨシのガイド遍歴④",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "32",
+      "title": "ゲストに気を使いすぎるのも逆効果？|ヨシのガイド遍歴⑤",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "33",
+      "title": "観光客と地元民のすれ違いを避けるために|オーバーツーリズムについて考える",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "34",
+      "title": "ガイドってやる意味あるの？|ユウキのガイド遍歴①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "35",
+      "title": "ゲストが喜ぶものを決めつけるな！|ユウキのガイド遍歴②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "36",
+      "title": "今すぐAirbnbで貸切ツアーをつくろう！|限定紹介プログラムについて",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "37",
+      "title": "「これで喜ぶんでしょ？」そんな思い込みは捨てるべし！|ユウキのガイド遍歴③",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "38",
+      "title": "自分にしかできないツアーを提供したい！|Personalizedツアー希望者①ダイチさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "39",
+      "title": "食のコンシェルジュとして活動したい！|Personalizedツアー希望者②マリコさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "40",
+      "title": "夏のおすすめアイテム紹介|暑さ対策について",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "41",
+      "title": "ガイド必見のサービス&商品紹介|ガイドの体調管理法",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "42",
+      "title": "単月300万人突破！しかし異変も..？|2024年6月の訪日観光客データ",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "43",
+      "title": "本当に喜ばれるものはコレだ！|ゲストの意外なリクエストとは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "44",
+      "title": "料理体験を経てインフルエンサーに！コロナ禍を乗り切った経緯とは？|ゲスト・ミワさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "45",
+      "title": "食器から食文化を変えていく！こだわりの一品使ってみませんか？|ゲスト・ミワさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "46",
+      "title": "年末年始、ゲストに何を勧める？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "47",
+      "title": "大阪でもカスタマイズツアーを始めよう！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "48",
+      "title": "ひるおびで新宿ツアーが紹介されました！|急なインタビューへの備えとは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "49",
+      "title": "Suica/充電器/シェアサイクル/終電|意外と喜ばれる豆知識",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "50",
+      "title": "祝50回！1年のラジオ配信を振り返る",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "51",
+      "title": "ついに規制解除！Airbnb体験ツアー登録が可能になりました！！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "52",
+      "title": "ボードゲームで体験ツアーを作りたい！|ゲスト:カラスさん①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "53",
+      "title": "とりあえず何から始めるべき？最初の一歩を踏み出そう！|ゲスト:カラスさん②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "54",
+      "title": "インスタがプチバズり！その理由は？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "55",
+      "title": "ツアーガイドのAI活用/最新ツールはこう使うべし！！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "56",
+      "title": "実際のところ何するの？ハロウィンについて聞かれた時の対応",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "57",
+      "title": "ツアーガイドにオススメの書籍3選",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "58",
+      "title": "ウォーキングツアーをする時のコツと注意点は？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "59",
+      "title": "適切なタイミング/メリット・デメリットは？法人成りについて",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "60",
+      "title": "即対応しないとアカウント削除?!ViatorのEU規制への対応について説明します",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "61",
+      "title": "2024年11月のざっくり所感",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "62",
+      "title": "最近どんなゲストが増えた？2024年振り返り|姉妹番組コラボ回(前編)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "63",
+      "title": "2024年の訪日外客数、2019年を超え過去最多！/行く年来る年",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "64",
+      "title": "年末年始はどうだった？/富裕層のもてなし方",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "65",
+      "title": "日常生活の延長？それこそが魅力的なコンテンツ！ゲストカズさん&ノビーさん①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "66",
+      "title": "後の心配よりも楽しさを追求せよ！ゲストカズさん&ノビーさん②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "67",
+      "title": "1月2月は閑散期！海外旅行に行ってきました",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "68",
+      "title": "「一杯どうぞ！」ゲストからチップをもらう為の工夫",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "69",
+      "title": "体験ツアー始めました！何に苦労した？(ゲストアキコさん①)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "70",
+      "title": "集客どうしてる？始めたての人が考えるべき事とは(ゲストアキコさん②)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "71",
+      "title": "来場数見込2800万人！大阪万博と体験ツアーの関連性",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "72",
+      "title": "最高記録更新中！2025年上旬の定点観測",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "73",
+      "title": "質より量！SNSの毎日投稿を1ヶ月半やってみた",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "74",
+      "title": "ツアーガイドが買って良かったもの",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "75",
+      "title": "ゲストにあげると喜ばれるプレゼント",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "76",
+      "title": "風俗/ゲームセンター/退職代行...話すとウケる日本の裏話",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "77",
+      "title": "宣材写真はここで撮れる！訪日外国人とどこで仲良くなるの？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "78",
+      "title": "OTAサイト最新動向2025",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "79",
+      "title": "エアビーがアップデート！Airbnbサービスとは？便利になった点は？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "80",
+      "title": "日本入国に時間がかかる...そんな時はこの裏ワザ！/訪日旅行者の困りごと",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "81",
+      "title": "JTB Bokunとは？使いこなせれば便利な予約管理ツールの紹介",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "82",
+      "title": "パーソナライズツアーで何を紹介する？脱サラツアーガイド・Ayanoさん",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "83",
+      "title": "レビューのプレッシャー、体力管理ってどうしてる？ゲストAyanoさん②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "84",
+      "title": "ゲストが熱中症になったらどう対応すべき？(ゲストゆりさん①)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "85",
+      "title": "ツアー中、どこまで深く情報共有すべき？(ゲストゆりさん②)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "86",
+      "title": "大阪万博行きました！率直な感想・来場時の注意点は？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "87",
+      "title": "LLMO(大規模言語モデル最適化)？AI時代の集客にすべきこと",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "88",
+      "title": "上半期だけで二千万人突破！2025年4-6月の訪日外客数データ",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "89",
+      "title": "日本語講師はガイドにオススメ！|副業紹介①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "90",
+      "title": "日常生活自体がユニークな体験！横浜ラーメンツアーの感想",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "91",
+      "title": "中国で人口トップ！体験ツアーで知った重慶の実情とは？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "92",
+      "title": "集客が一時停止してるかも？Airbnbの書類申請問題について",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "93",
+      "title": "中国・重慶で参加したツアーのここが良かった！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "94",
+      "title": "体験ツアーガイドの本を出版しました！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "95",
+      "title": "どんな人にお願いすべき？補助ホストについてのお悩み相談",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "96",
+      "title": "大物インフルエンサーを案内して気づいたこと",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "97",
+      "title": "観光\"未\"立国～ニッポンの現状～の感想",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "98",
+      "title": "2025年も終盤！年末年始のツアーはどう備えるべき？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "99",
+      "title": "年間訪日客3000万人突破！2025年7-9月定点観測",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "100",
+      "title": "祝百回！2年間の放送を振り返る",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "101",
+      "title": "睡眠・運動軽んじてない？ツアーガイドの健康管理",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "102",
+      "title": "オーバーツーリズムにガイドができること",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "103",
+      "title": "バズるコツは「こすり続ける」こと？YoutuberツアーガイドToshiさんに聞いてみた",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "104",
+      "title": "全国にツアーガイドのネットワークを広げたい！今後の目標を聞いてみた(ゲスト:Toshiさん②)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "105",
+      "title": "ツアーガイドの閑散期の過ごし方",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "106",
+      "title": "フォロワー1万人達成！インスタグラムアカウントの運用について振り返る",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "107",
+      "title": "2時間で楽しませる皇居ツアーのススメ(監修:脱サラガイドAyanoさん)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "108",
+      "title": "どんなツアーをするべき？体験ツアーの始め方①",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "109",
+      "title": "タイトル・プロフィール・写真はどう決める？体験ツアーの始め方②",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "110",
+      "title": "レビューとSNSで集客！体験ツアーの始め方③",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "111",
+      "title": "もうすぐ春ですね_繁忙期に向けてのツアー準備",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "112",
+      "title": "こんな時どうする？日本の暗黙のルールについて説明",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "113",
+      "title": "台湾有事問題の影響・2026年のトレンド予想は？2025年10-12月定点観測",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "114",
+      "title": "地方にゲストが来ない場合の集客方法",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "115",
+      "title": "Viatorのレビューを書いてもらう方法",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "116",
+      "title": "Airbnb Experienceのミートアップに参加してきました",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "117",
+      "title": "英語が話せなくてもガイドができる！AI翻訳の可能性",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "118",
+      "title": "ゲストが1日ヒマな時、どこをおすすめする？",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "119",
+      "title": "話しすぎはNG？VIPゲストのガイドで気を付ける3つのポイント",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "120",
+      "title": "ゲストに効率よくレビューを書いてもらおう！",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "121",
+      "title": "BUB Activity Centerに行ってきた",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "122",
+      "title": "遅刻・音信不通・迷子..ガイド時の緊急対応について",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "123",
+      "title": "訪日旅行者のお国柄",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "124",
+      "title": "イースターの影響は？2026年第一四半期の訪日外客数定点観測",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "125",
+      "title": "団体ガイドのコツを聞く(ゲスト:まさやんさん)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "126",
+      "title": "日本に来たきっかけは？ゲストを楽しませるための会話質問集",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "127",
+      "title": "ハイヤードライバーさんとの付き合い方(ゲスト:かぴさん)",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "128",
+      "title": "チケットはオンラインで買うべし！江戸東京博物館に行ってきた",
+      "desc": "",
+      "duration": "",
+      "spotify": ""
+    },
+    {
+      "number": "129",
+      "title": "AIエージェントのここがすごい！Claude Codeとインバウンドビジネスの親和性",
+      "desc": "当番組がYoutubeでも聴けるようになりました。登録・高評価よろしくお願いします！https://www.youtube.com/@taiken_radio",
+      "duration": "00:21:36",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/129_AIClaude-Code-e3kej22"
+    },
+    {
+      "number": "130",
+      "title": "2026梅雨入り！雨天時ツアーで注意すべきことは？",
+      "desc": "当番組がYoutubeでも聴けるようになりました。登録・高評価よろしくお願いします！https://www.youtube.com/@taiken_radio",
+      "duration": "00:24:49",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/130_2026-e3kmobm"
+    },
+    {
+      "number": "131",
+      "title": "たけしの風雲城が有名？海外で有名な日本のコンテンツ",
+      "desc": "当番組がYoutubeでも聴けるようになりました。登録・高評価よろしくお願いします！https://www.youtube.com/@taiken_radio",
+      "duration": "00:25:31",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/131_-e3kmp73"
+    },
+    {
+      "number": "132",
+      "title": "サイクルツアーは気軽に始められる！インバウンドに人気の秘密とガイドの課題",
+      "desc": "・ヨシが体験したしまなみ海道サイクルツアーの魅力 (02:43)・インバウンドに大人気の意外なサイクルツアーの実態 (03:53)・ロードバイクではなく電動アシスト自転車で気軽に楽しめる (15:28)・東京の東側など街中の日常に入り込むようなツアーも可能 (09:02)・運動しながら地域の色々なものを食べて回れる楽しさ (06:38)・ガイドとして始める際の課題は自転車の手配とメンテナンス (1",
+      "duration": "00:28:06",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/132_-e3lomhs"
+    },
+    {
+      "number": "133",
+      "title": "公開収録！AIツールと行動力で体験ツアーガイドをはじめよう！(ゲスト:あきこさん&せいじさん)",
+      "desc": "ラーメン作りと日本料理教室の体験ツアーガイドであるゲストのアキコさんとセイジさんが、英語不要で海外ゲストを案内できるAI翻訳ツールや、渋谷でのナンパやインフルエンサーを活用した集客戦略、そしてツアーの楽しさや食事制限への対応を語ります。=・ゲストによるラーメン作り体験と日本料理教室 ・英語ができなくても海外向けガイドが可能なAI翻訳ツール ・渋谷でのナンパから始まったツアー集客とインフルエンサー活",
+      "duration": "00:30:58",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/133_AI-e3loumv"
+    },
+    {
+      "number": "134",
+      "title": "甘く見てはいけない！真夏のガイドについての注意点",
+      "desc": "・「命の危険」を伴う真夏のツアー運営と事前の注意喚起 (02:39)・日中のツアー時間帯を避け、休憩と水分補給を促す工夫 (03:56)・ゲストの熱中症対策は強制的にでも水を飲ませるのが吉 (07:12)・過去の事例から学ぶ、熱中症時の応急処置と体冷却の重要ポイント (08:53)・日本での救急車利用と医療費の実情、そしてツアー開催中止の判断 (17:22)・夏のツアーガイド必携アイテム：冷却スプ",
+      "duration": "00:30:51",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/134_-e3lor6v"
+    },
+    {
+      "number": "135",
+      "title": "[緊急ニュース]賠償責任保険(PLI)とは？8月からViatorで登録必須に！",
+      "desc": "- Updated Supplier Agreement (August 2026)https://operatorresources.viator.com/updated-supplier-agreement-august-2026Viatorは8月1日から賠償責任保険（PLI）の加入を義務化。未提出や内容不備の場合、アカウントが停止される可能性があります。残り約2週間と短いため、まずは保険代理",
+      "duration": "00:23:42",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/135_PLI8Viator-e3m6dva"
+    },
+    {
+      "number": "136",
+      "title": "インバウンドの転換点｜都心は質、地方は量で勝負",
+      "desc": "このエピソードでは、日本のインバウンド観光が転換期を迎え、都心部が飽和状態に達する一方、地方には大きな伸びしろがある現状を解説します。世界各国のオーバーツーリズム対策事例や、今後の都心と地方それぞれの戦略について、具体的なアプローチと展望を深掘りします。=・日本のインバウンド観光客数が前年比減、潮目が変わりつつある現状・何もしなくても増える時代は終わり、年間6000万人目標達成が困難に・アイスラン",
+      "duration": "00:35:24",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/136_-e3lpobn"
+    },
+    {
+      "number": "137",
+      "title": "AIを「相談相手」にしよう｜ツアーガイドのAI活用術と自己診断のヒケツ",
+      "desc": "このエピソードでは、ツアーガイドがAI（Claude Code）をどのように活用しているかを紹介します。レビュー返信、写真選定、ホームページ作成、SEO対策などの具体例を挙げながら、AIには指示ではなく「相談」をすること、そして「育てる」意識で接することが重要だと解説します。=・AIがツアーガイドのレビュー返信文作成を自動化・AIが大量のツアー写真から「良いもの」を選定し、ウェブページ作成・AIに",
+      "duration": "00:26:56",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/137_AIAI-e3m3fmg"
+    },
+    {
+      "number": "138",
+      "title": "直予約のトラブル回避！キャンセルポリシーの作り方",
+      "desc": "このエピソードでは、直予約のゲストからのキャンセル時にトラブルを防ぐためのキャンセルポリシーの策定方法を解説します。実際の経験談を交え、プラットフォーム外の予約におけるポリシーの重要性、立て替え費用やノーショー時の対応、賠償責任保険の必要性、そしてAIを活用した契約書作成のポイントまでを網羅します。=・直予約ゲストからのキャンセルポリシーの決め方・台風時の大口案件で経験したキャンセル対応の困難・プ",
+      "duration": "00:40:05",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/138_-e3mei1m"
+    },
+    {
+      "number": "139",
+      "title": "2026年Q2のインバウンド動向｜中国の減少と欧米の伸び悩み",
+      "desc": "2026年第2四半期（4-6月）の訪日外国人旅行者数は前年比で減少傾向にあり、特に中国からの大幅減が影響しています。欧米からの旅行者は増加しているものの伸び率は鈍化しており、消費傾向も変化が見られ、インバウンド市場が新たなフェーズに突入したことが示唆されました。=・2026年Q2の訪日客数が減少、特に中国からの旅行者が大幅減・欧米からの旅行者は増加傾向だが、かつての成長率は鈍化している・外国人旅行",
+      "duration": "00:37:17",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/139_2026Q2-e3nruf7"
+    },
+    {
+      "number": "140",
+      "title": "AIで集客！外国人向け記事作成術｜広島・博多のインバウンド視察報告",
+      "desc": "・ヨシの広島・博多視察報告・宮島は欧米系観光客に人気！厳島神社と瀬戸内海の絶景・インバウンド動向分析：欧米人は歴史、アジア人は映えを重視・AIを活用した外国人向け記事作成と集客戦略・災害時における外国人旅行者への情報提供の課題",
+      "duration": "00:26:58",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/140_AI-e3nruit"
+    },
+    {
+      "number": "141",
+      "title": "米国最新事情｜物価高騰とガイドが学んだ差別化戦略",
+      "desc": "・日本のインバウンド観光客数が前年比減、潮目が変わりつつある現状・何もしなくても増える時代は終わり、年間6000万人目標達成が困難に・アイスランドやバルセロナが直面したオーバーツーリズム問題と対策事例・富士山の入山料、京都・祇園の住民専用路、バルセロナの民泊全廃などの具体策・SNSと格安航空券が牽引した「量」の時代から、「質」を重視する観光へシフト・都心は個性化された「質」で差別化、地方は政府主導",
+      "duration": "00:39:17",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/141_-e3o95s1"
+    },
+    {
+      "number": "142",
+      "title": "秋の繁忙期を乗り切る！ガイド業務の効率化術",
+      "desc": "・秋の繁忙期に向けた事前の準備と確認・AIで新たな予約経路を開拓しカレンダーを整理・天候によるキャンセルの判断基準を明確にする・自分の休む日を事前に決めて連勤疲れを回避・AIによる自動編集でウェアラブルカメラを活用",
+      "duration": "00:24:14",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/142_-e3o96tv"
+    },
+    {
+      "number": "143",
+      "title": "OTA選びの新常識｜AIで広がる集客チャネルと業務効率化",
+      "desc": "・パーソナリティたちが現在利用中の主要OTAと体験談・AIが調査した！世界各国の主要OTAリストと特徴・高単価ツアーも可能？ユニークなOTA活用戦略・AIで実現する、OTA別価格設定とブッキング自動化・面倒なOTA登録申請をAIで効率化する手順",
+      "duration": "00:25:44",
+      "spotify": "https://podcasters.spotify.com/pod/show/taikenradio/episodes/143_OTAAI-e3ov0pc"
+    }
   ]
 }
